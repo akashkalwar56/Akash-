@@ -1,0 +1,6 @@
+{
+  "name": "NPMart",
+  "description": "Nepal's premium e-commerce destination with multi-language support (Nepali & English) and a seamless shopping experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["E-commerce", "Multi-language Support", "Admin Dashboard", "Firebase Integration"]
+}
